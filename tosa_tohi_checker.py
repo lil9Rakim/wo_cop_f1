@@ -5,7 +5,7 @@ for i in range(len(c)-1):
     k = c[i] - c[i+1]
     tosa.append(k)
     
-pp = tosa.count(tosa[0])   
+pp = tosa.count(tosa[0])   #最初の要素と一致する要素数をカウントする方法(count関数)
 if pp == len(tosa):
     print("Yes")
 else:
